@@ -1,0 +1,297 @@
+<style>
+slider {
+   margin: 0 auto;
+   width: 900px;
+   max-width: 100%;
+   
+}
+#slider input[type=radio] {
+   display: none;
+}
+#slider label {
+   cursor:pointer;
+   text-decoration: none;
+}
+#slides {
+   padding: 10px;
+   border: 3px solid #ccc;
+   background: #d3c6c6;
+   position: relative;
+   z-index: 1;
+}
+#overflow {
+   width: 100%;
+   overflow: hidden;
+}
+#slide1:checked ~ #slides .inner {
+   margin-left: 0;
+}
+#slide2:checked ~ #slides .inner {
+   margin-left: -100%;
+}
+#slide3:checked ~ #slides .inner {
+   margin-left: -200%;
+}
+#slide4:checked ~ #slides .inner {
+   margin-left: -300%;
+}
+#slides .inner {
+   transition: margin-left 800ms cubic-bezier(0.770, 0.000, 0.175, 1.000);
+   width:400%;
+   line-height: 0;
+   height: 400px;
+}
+#slides .slide {
+   width: 25%;
+   float:left;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100%;
+   color: #fff;
+}
+#slides .slide_1 {
+    background-image: url(noFilter.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+#slides .slide_2 {
+   background-image: url(brain.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+#slides .slide_3 {
+    background-image: url(storm.jpg);
+    background-repeat: no-repeat;
+    background-position;
+}
+#slides .slide_4 {
+    background-image: url(fun.jpeg);
+    background-repeat: no-repeat;
+    background-size:auto;
+ 
+}
+#controls {
+   margin: -180px 0 0 0;
+   width: 100%;
+   height: 50px;
+   z-index: 3;
+   position: relative;
+}
+#controls label {
+   transition: opacity 0.2s ease-out;
+   display: none;
+   width: 50px;
+   height: 50px;
+   opacity: .4;
+}
+#controls label:hover {
+   opacity: 1;
+}
+#slide1:checked ~ #controls label:nth-child(2),
+#slide2:checked ~ #controls label:nth-child(3),
+#slide3:checked ~ #controls label:nth-child(4),
+#slide4:checked ~ #controls label:nth-child(1) {
+   background: url(https://image.flaticon.com/icons/svg/130/130884.svg) no-repeat;
+   float:right;
+   margin: 0 -50px 0 0;
+   display: block;
+}
+#slide1:checked ~ #controls label:nth-last-child(2),
+#slide2:checked ~ #controls label:nth-last-child(3),
+#slide3:checked ~ #controls label:nth-last-child(4),
+#slide4:checked ~ #controls label:nth-last-child(1) {
+   background: url(https://image.flaticon.com/icons/svg/130/130882.svg) no-repeat;
+   float:left;
+   margin: 0 0 0 -50px;
+   display: block;
+}
+#bullets {
+   margin: 150px 0 0;
+   text-align: center;
+}
+#bullets label {
+   display: inline-block;
+   width: 10px;
+   height: 10px;
+   border-radius:100%;
+   background: #ccc;
+   margin: 0 10px;
+}
+#slide1:checked ~ #bullets label:nth-child(1),
+#slide2:checked ~ #bullets label:nth-child(2),
+#slide3:checked ~ #bullets label:nth-child(3),
+#slide4:checked ~ #bullets label:nth-child(4) {
+   background: #444;
+}
+@media screen and (max-width: 900px) {
+   #slide1:checked ~ #controls label:nth-child(2),
+   #slide2:checked ~ #controls label:nth-child(3),
+   #slide3:checked ~ #controls label:nth-child(4),
+   #slide4:checked ~ #controls label:nth-child(1),
+   #slide1:checked ~ #controls label:nth-last-child(2),
+   #slide2:checked ~ #controls label:nth-last-child(3),
+   #slide3:checked ~ #controls label:nth-last-child(4),
+   #slide4:checked ~ #controls label:nth-last-child(1) {
+      margin: 0;
+   }
+   #slides {
+     max-width: calc(100px - 140px);
+      margin: 0 auto;
+   }
+}
+.one{
+    color: rgb(22, 22, 56);
+    text-align: center;
+}
+.n{
+    background-color: #a28f8f;
+}
+
+</style>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Split Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      display: flex;
+      height: 100vh; /* full height */
+    }
+    .left, .right {
+      flex: 1; /* split equally */
+      padding: 20px;
+      color: white;
+    }
+    .left {
+      background-image:url(techhh.jpeg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      
+      
+    }
+    .right {
+      background-image:url(techhh.jpeg);
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <center>
+      <h1>🎉 Event Prizes Technical event 🎉</h1>
+     <h2> 1. CodeStorm</h2><h3>
+🥇 Laptop Backpack + Smartwatch<br>
+🥈 Wireless Earbuds<br>
+🥉 Mechanical Keyboard<br>
+</h3>
+<h2>2. TechTalks</h2><h3>
+🥇 Kindle<br>
+🥈 Bluetooth Speaker<br>
+🥉 Wireless Mouse + Keyboard<br></h3>
+<h2>3. Hack the Horizon</h2><h3>
+🥇 Tablet<br>
+🥈 Noise-Cancelling Headphones<br>
+🥉 External Hard Drive<br>
+</h3>
+<h2>4. Treasure Quest</h2><h3>
+🥇 Fitness Band<br>
+🥈 Power Bank<br>
+🥉 USB Gadget Pack<br>
+</h3>
+      </center>
+    </div>
+    <div class="right"><center>
+      <h1>🎉 Event Prizes NON-Technical event 🎉</h1>
+<h2>1. Brain Brew</h2><h3>
+🥇 Board Games Set<br>
+🥈 Puzzle Kit<br>
+🥉 Notebooks + Pen Set<br>
+</h3><h2>2. Word War</h2><h3>
+🥇 Kindle / E-Reader<br>
+🥈 Dictionary / Book Set<br>
+🥉 Stationery Kit<br>
+</h3><h2>3. Rhythm Riot</h2><h3>
+🥇 Bluetooth Speaker<br>
+🥈 Headphones<br>
+🥉 Music Gift Card<br>
+</h3><h2>4. Treasure Quest</h2><h3>
+🥇 Fitness Band<br>
+🥈 Power Bank<br>
+🥉 USB Gadget Pack<br>
+</h3>></center>
+
+    </div>
+  </div>
+</body>
+</html><div><center>
+   <h2>WE PROVIDED PARTICIPATE CERFICATE FOR ALL PARTICIPENTS</center></h2>
+</div>
+<div id="slider">
+   <input type="radio" name="slider" id="slide1" checked>
+   <input type="radio" name="slider" id="slide2">
+   <input type="radio" name="slider" id="slide3">
+   <input type="radio" name="slider" id="slide4">
+   <div id="slides">
+      <div id="overflow">
+         <div class="inner">
+            <div class="slide slide_1">
+               <div class="slide-content">
+                
+
+               </div>
+            </div>
+            <div class="slide slide_2">
+               <div class="slide-content">
+                  <h2>Slide 2</h2>
+                  <p>Content for Slide 2</p>
+               </div>
+            </div>
+            <div class="slide slide_3">
+               <div class="slide-content">
+                  <h2>Slide 3</h2>
+                  <p>Content for Slide 3</p>
+               </div>
+            </div>
+            <div class="slide slide_4">
+               <div class="slide-content">
+                  <h2></h2>
+                  <p>Content for Slide 4</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <div id="controls">
+      <label for="slide1"></label>
+      <label for="slide2"></label>
+      <label for="slide3"></label>
+      <label for="slide4"></label>
+   </div>
+   <div id="bullets">
+      <label for="slide1"></label>
+      <label for="slide2"></label>
+      <label for="slide3"></label>
+      <label for="slide4"></label>
+   </div>
+</div>
+
+
+<div>
+    <center>
+    <a href="reg.html"><h2>GO TO HOME PAGE</h2></a>
+    </center></div>
+</div>
+

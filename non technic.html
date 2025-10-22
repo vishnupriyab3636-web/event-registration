@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<head>
+    <title>registration</title>
+</head>
+<body>
+    <center>
+    
+ <style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        color: bisque;
+      }
+        body{
+            background-image: url(reg.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            
+        
+    }.thas{
+          position: relative;
+          width: 550px;
+          height: 550px;
+        
+          background: transparent;
+          border: 2px solid rgba(255,255,255, .5);
+          border-radius: 25px;
+          backdrop-filter: blur(20px);
+          box-shadow: 0 0 30px rgba(0,0,0,.5);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-top-left-radius: 90px; 
+          border-bottom-right-radius: 90px;
+          
+        }
+        h1{
+          text-align: center;
+          padding: 20px;
+        }
+        .inputs{
+           margin: 2.5px;
+           font-weight: 500;
+           font-size: 1.2rem;
+        }
+        .text{
+          width: 100%;
+          padding: 8px;
+          border: 1px solid;
+          cursor: pointer;
+        }
+        .radio{
+          margin-left: 10px;
+        }
+        button{
+          width: 100%;
+          background-color: slateblue;
+          border: none;
+          padding: 10PX;
+          font-size: 1.5rem;
+          font-weight: bolder;
+          color: white;
+        }
+        .yes{
+          padding: 8px;
+          text-shadow: 0.5px 0.5px;
+          
+        }
+        .code{
+          padding: 10px;
+        }
+        .why{
+          padding: 10px;
+          text-shadow: 1px 1px;
+        }
+        .four{
+            padding-bottom: 10px;
+        }
+        </style>
+        
+        
+ </style>
+ <center>
+    <h1 class="four">NON-TECHNICAL REGISTRATION</h1>
+          <div class="thas">
+            <form>
+              <div class="inputs">
+              <label for="NAME">NAME:</label>
+              <input type="text" id="NAME" name="NAME" placeholder="ENTER YOUR NAME" class="text" required>
+              </div>
+              <div class="inputs">
+              <label for="AGE">AGE:</label>
+              <input type="text" id="NAME" name="NAME" placeholder="ENTER YOUR AGE" class="text" required>
+              </div>
+              <div class="inputs">
+              <label for="RRN">RRN:</label>
+              <input type="text" id="NAME" name="NAME" placeholder="ENTER YOUR RRN" class="text" required></div>
+              <div class="inputs">
+              <label for="EMAIL">EMAIL:</label>
+              <input type="email" id="EMAIL" name="EMAIL" placeholder="ENTER YOUR EMAIL" class="text" required></div>
+              <div class="inputs">
+              <label>GENDER:</label>
+              <input type="radio" id="female" name="gender" value="female" class="radio" required>
+              <label for="female">FEMALE</label>
+              <input type="radio" id="female" name="gender" value="male" class="radio" required>
+              <label for="male">MALE</label>
+              <input type="radio" id="OTHERS" name="gender" value="OTHERS" class="radio" required>
+              <label for="female">OTHERS</label></div>
+              <div class="inputs">
+              <label for="SELECT DEPARTMENT"> DEPARTMENT:</label>
+              <input list="DEPARTMENT" id=" SELECT DEPARTMENT" name="SELECT DEPARTMENT" placeholder="CHOOSE YOUR DEPARTMENT" class="text" required>
+              <datalist id="DEPARTMENT">
+                <option value="B.TECH"></option>
+                <option value="B.SC"></option>
+                <option value=" B.PHARM"></option>  
+                <option value=" BCA"></option>
+              </datalist>
+              </div>
+              <div class="inputs">
+              <label for="SELECT EVENT">EVENTS:</label>
+              <input list="EVENT" id="SELECT EVENT" name="SELECT EVENT" placeholder="CHOOSE THE EVENTS" class="text" required>
+              <datalist id="EVENT">
+                <option value=" BREW"></option>
+                <option value="  WORD WAR"></option>
+                <option value="RHYTHM RIOT"></option>
+                <option value=" Just A Minute (JAM)"></option>
+              </datalist>
+              </div>
+              <div class="inputs">
+                <button>REGISTER</button>
+              </div>
+              </div>
+          
+        </form>
+
+ </center>
+
+    
+</center>
+
+</body>
+<center>
+<footer>
+    <div class="one">
+<a  href="reg.html">
+    <h3 class="why">GO TO HOME PAGE</h3>
+</div>
+</center>
+</footer>
+</html>
